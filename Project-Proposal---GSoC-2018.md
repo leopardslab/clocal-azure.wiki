@@ -1,14 +1,14 @@
-**CLocal Azure Project Proposal - GSoC 2018       **  **       **
+# [CLocal Azure - Project Proposal GSoC 2018](https://docs.google.com/document/d/1V-FrDd1GbaEzZJxsP1fYuRVr7YqRi2KFi5YP6CTfTik/edit?usp=sharing)
 
 [Google Doc URL](https://docs.google.com/document/d/1V-FrDd1GbaEzZJxsP1fYuRVr7YqRi2KFi5YP6CTfTik/edit?usp=sharing) 
 
 1. Are you a SCoRe contributor/ Have you contributed to SCoRe before?
 
-_Yes, I have started contributing to SCoRe since 26th October 2017. My first contribution is to SCoRe website. And I have got the opportunity to mentor GCI 2017 for GoCloud and NodeCloud projects. I started working stackle project mostly because the technologies are familiar for me. And while going through stackle project, I have checked on projects like Go Cloud, Node Cloud, Massa, DroneSym as well.  And here is the list of issues and pull requests I have engaged so far.  _
+_Yes, I have started contributing to SCoRe since 26th October 2017. My first contribution is to SCoRe website. And I have got the opportunity to mentor GCI 2017 for GoCloud and NodeCloud projects. I started working stackle project mostly because the technologies are familiar for me. And while going through stackle project, I have checked on projects like Go Cloud, Node Cloud, Massa, DroneSym as well.  And here is the list of issues and pull requests I have engaged so far._
 
 **Pull Requests**
 
-- Solving errors in the css file, refactoring the code and update readme for stackle
+- Solving errors in the css file, refactoring the code and update readme for stackle 
 
 [https://github.com/scorelab/Stackle/pull/111](https://github.com/scorelab/Stackle/pull/111)
 
@@ -28,7 +28,7 @@ _Yes, I have started contributing to SCoRe since 26th October 2017. My first con
 
 - Suggesting to add an architecture diagram for Stackle
 
-        [https://github.com/scorelab/Stackle/issues/116](https://github.com/scorelab/Stackle/issues/116)
+[https://github.com/scorelab/Stackle/issues/116](https://github.com/scorelab/Stackle/issues/116)
 
 - Suggesting to implement Go Cloud CLI
 
@@ -64,7 +64,7 @@ _Yes, I have started contributing to SCoRe since 26th October 2017. My first con
 
 - Couldn&#39;t run the project on MacOS
 
-        [https://github.com/cloudlibz/nodecloud/issues/58](https://github.com/cloudlibz/nodecloud/issues/58)
+[https://github.com/cloudlibz/nodecloud/issues/58](https://github.com/cloudlibz/nodecloud/issues/58)
 
 2. How can we reach you (eg: email) if we have questions about your application?
 
@@ -88,7 +88,7 @@ _CLocal - Azure_
 
 - _CLocal - Azure_
 
-      b. How you will approach that project portion (with your milestones)
+     b. How you will approach that project portion (with your milestones)
 
 _CLocal azure is an emulation engine for Azure platform which will help the users to easy-to-use by mocking the services local environment before trying on the azure cloud. Ultimate goal is to develop a local azure stack to develop and test the azure apps locally._
 
@@ -103,8 +103,7 @@ _Milestones:_
 - Adding documentation, improve code quality, gh-page - 5th August.
 
 6. If you have your own project to propose, please describe it here:
-
----
+Not own project
 
 7. Projects related details. (Have you tried that project you selected from SCoRe project list? What problems, if any, were presented? What prevented you from getting the entire system up and running?)
 
@@ -143,15 +142,15 @@ _DiTEC (Diploma in IT)_
 
  University Projects
 
-        i. Healthy Office Plus
+i. Healthy Office Plus
 
-                This project is based on a smart IOT product which is used to monitor the sitting pattern of office based employees. In order to detect the presence of the employees at the desk area, two sensors are permanently fixed beneath the work table of the employee. The values generated from these two sensors are logically &quot;and&quot; operated to activate the trigger pin, use of triggers along with mail and SMS integration, as soon as the pin is triggered an email is sent and once the sitting pattern of the user is detected it sends notification to the android based application. The mobile application integrates the current healthiness of the user via an avatar. To keep the avatar healthy, user must be in a good healthy condition. Furthermore, we are planning to monitor the user and create a pattern of the behavior, and get more flexible according to each user.
+This project is based on a smart IOT product which is used to monitor the sitting pattern of office based employees. In order to detect the presence of the employees at the desk area, two sensors are permanently fixed beneath the work table of the employee. The values generated from these two sensors are logically &quot;and&quot; operated to activate the trigger pin, use of triggers along with mail and SMS integration, as soon as the pin is triggered an email is sent and once the sitting pattern of the user is detected it sends notification to the android based application. The mobile application integrates the current healthiness of the user via an avatar. To keep the avatar healthy, user must be in a good healthy condition. Furthermore, we are planning to monitor the user and create a pattern of the behavior, and get more flexible according to each user.
 
 **Publication** - ISSN 2478-1010 - International Conference on Innovations in Info-business and Technology-2017 (ICIIT-2017)
 
-        ii. Drotch - Wearable Quadcopter
+ii. Drotch - Wearable Quadcopter
 
-                Drotch is a wearable device which can be used as a quadcopter and at the same time as a wrist watch. The prototype was submitted to Cutting Edge exhibition on 2016 which was held at IIT. The project was an Arduino based voice controlled device connected with bluetooth with an android application.
+Drotch is a wearable device which can be used as a quadcopter and at the same time as a wrist watch. The prototype was submitted to Cutting Edge exhibition on 2016 which was held at IIT. The project was an Arduino based voice controlled device connected with bluetooth with an android application.
 
 **Article** - [http://readme.lk/saw-cutting-edge-2016-part-two/](http://readme.lk/saw-cutting-edge-2016-part-two/)
 
@@ -281,7 +280,7 @@ Bug Reporting,
 
 - Suggesting to add an architecture diagram for Stackle
 
-        [https://github.com/scorelab/Stackle/issues/116](https://github.com/scorelab/Stackle/issues/116)
+[https://github.com/scorelab/Stackle/issues/116](https://github.com/scorelab/Stackle/issues/116)
 
 - Suggesting to implement Go Cloud CLI
 
@@ -317,7 +316,7 @@ Bug Reporting,
 
 - Couldn&#39;t run the project on MacOS
 
-        [https://github.com/cloudlibz/nodecloud/issues/58](https://github.com/cloudlibz/nodecloud/issues/58)
+[https://github.com/cloudlibz/nodecloud/issues/58](https://github.com/cloudlibz/nodecloud/issues/58)
 
 Pull Requests,
 
