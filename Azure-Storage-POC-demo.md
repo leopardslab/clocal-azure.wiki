@@ -27,3 +27,23 @@ To define the properties of the docker image,
 `var docker3 = new Docker({protocol:'http', host: '127.0.0.1', port: 3000});`
 
 `var docker4 = new Docker({host: '127.0.0.1', port: 3000}); //defaults to http`
+
+
+### Limitations [TODO]
+
+Azurite TODO List
+
+**Blob Storage API**
+* Account SAS Support [TODO]
+* See https://docs.microsoft.com/en-us/rest/api/storageservices/constructing-an-account-sas for specification
+* Get Blob Service Stats [TODO]
+* Retrieves statistics related to replication for the Blob service. This operation is only available on the secondary location endpoint when read-access geo-redundant replication is enabled for the storage account.
+* Set Blob Tier [TODO] The Set Blob Tier operation sets the tier on a blob.
+
+**Table Storage API**
+* Get Table ACL [TODO]
+* Set Table ACL [TODO]
+* Entity Group Transaction (Batch Operation) [TODO]
+
+**Azure Storage Files API [TODO]**
+* API not implemented
