@@ -38,6 +38,7 @@ Entity Group Transaction (Batch Operation)
 
 # Suggested Features 
 
+* Common CLI for CLocal GCP & Azure
 * Azure Compute Emulator 
 * MYSQL Service
 * Azure Service Broker (https://github.com/Azure/meta-azure-service-broker)
