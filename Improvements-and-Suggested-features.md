@@ -5,10 +5,12 @@ This page is regarding the improvements to be done for the existing developed se
 ## Azure Functions
 
 * Deploy the azure functions
+* Add Windows socket support
 
 ## Azure Storage 
 
 * Add Azure Storage Files support
+* Add Windows socket support
 
 * Azure Blob storage - 
 
@@ -35,7 +37,7 @@ Entity Group Transaction (Batch Operation)
 ## Azure API App Service
 
 * Add dynamic App support 
-
+* Add Windows socket support
 # Suggested Features 
 
 * Common CLI for CLocal GCP & Azure
