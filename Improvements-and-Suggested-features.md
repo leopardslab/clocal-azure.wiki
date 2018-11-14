@@ -44,5 +44,9 @@ Entity Group Transaction (Batch Operation)
 * Azure Compute Emulator 
 * MYSQL Service
 * Azure Service Broker (https://github.com/Azure/meta-azure-service-broker)
+* Data Lake Service
+* SQL Database
+* Queue Storage Service
+
 
 
